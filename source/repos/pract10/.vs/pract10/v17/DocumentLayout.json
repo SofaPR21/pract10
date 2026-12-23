@@ -1,0 +1,260 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hello\\source\\repos\\pract10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|c:\\users\\hello\\source\\repos\\pract10\\pract10\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|solutionrelative:pract10\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|c:\\users\\hello\\source\\repos\\pract10\\pract10\\patterns\\removeextraspacestransform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|solutionrelative:pract10\\patterns\\removeextraspacestransform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|c:\\users\\hello\\source\\repos\\pract10\\pract10\\patterns\\removeextraspacestransformcreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|solutionrelative:pract10\\patterns\\removeextraspacestransformcreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|c:\\users\\hello\\source\\repos\\pract10\\pract10\\patterns\\textprocessingpipeline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|solutionrelative:pract10\\patterns\\textprocessingpipeline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|c:\\users\\hello\\source\\repos\\pract10\\pract10\\patterns\\textprocessingpipelinebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|solutionrelative:pract10\\patterns\\textprocessingpipelinebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|c:\\users\\hello\\source\\repos\\pract10\\pract10\\patterns\\texttransformcreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|solutionrelative:pract10\\patterns\\texttransformcreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|c:\\users\\hello\\source\\repos\\pract10\\pract10\\patterns\\uppercasetransform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|solutionrelative:pract10\\patterns\\uppercasetransform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|c:\\users\\hello\\source\\repos\\pract10\\pract10\\patterns\\uppercasetransformcreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|solutionrelative:pract10\\patterns\\uppercasetransformcreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|c:\\users\\hello\\source\\repos\\pract10\\pract10\\patterns\\lowercasetransformcreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|solutionrelative:pract10\\patterns\\lowercasetransformcreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|c:\\users\\hello\\source\\repos\\pract10\\pract10\\patterns\\lowercasetransform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|solutionrelative:pract10\\patterns\\lowercasetransform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|c:\\users\\hello\\source\\repos\\pract10\\pract10\\patterns\\itexttransform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|solutionrelative:pract10\\patterns\\itexttransform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|c:\\users\\hello\\source\\repos\\pract10\\pract10\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|solutionrelative:pract10\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|c:\\users\\hello\\source\\repos\\pract10\\pract10\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|solutionrelative:pract10\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|c:\\users\\hello\\source\\repos\\pract10\\pract10\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1E95DEF-E1D2-41DD-BFE8-D888DB6533FF}|pract10\\pract10.csproj|solutionrelative:pract10\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpperCaseTransform.cs",
+              "DocumentMoniker": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\Patterns\\UpperCaseTransform.cs",
+              "RelativeDocumentMoniker": "pract10\\Patterns\\UpperCaseTransform.cs",
+              "ToolTip": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\Patterns\\UpperCaseTransform.cs",
+              "RelativeToolTip": "pract10\\Patterns\\UpperCaseTransform.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T07:34:42.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TextTransformCreator.cs",
+              "DocumentMoniker": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\Patterns\\TextTransformCreator.cs",
+              "RelativeDocumentMoniker": "pract10\\Patterns\\TextTransformCreator.cs",
+              "ToolTip": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\Patterns\\TextTransformCreator.cs",
+              "RelativeToolTip": "pract10\\Patterns\\TextTransformCreator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T07:34:37.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TextProcessingPipelineBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\Patterns\\TextProcessingPipelineBuilder.cs",
+              "RelativeDocumentMoniker": "pract10\\Patterns\\TextProcessingPipelineBuilder.cs",
+              "ToolTip": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\Patterns\\TextProcessingPipelineBuilder.cs",
+              "RelativeToolTip": "pract10\\Patterns\\TextProcessingPipelineBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T07:34:32.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TextProcessingPipeline.cs",
+              "DocumentMoniker": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\Patterns\\TextProcessingPipeline.cs",
+              "RelativeDocumentMoniker": "pract10\\Patterns\\TextProcessingPipeline.cs",
+              "ToolTip": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\Patterns\\TextProcessingPipeline.cs",
+              "RelativeToolTip": "pract10\\Patterns\\TextProcessingPipeline.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T07:34:26.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RemoveExtraSpacesTransformCreator.cs",
+              "DocumentMoniker": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\Patterns\\RemoveExtraSpacesTransformCreator.cs",
+              "RelativeDocumentMoniker": "pract10\\Patterns\\RemoveExtraSpacesTransformCreator.cs",
+              "ToolTip": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\Patterns\\RemoveExtraSpacesTransformCreator.cs",
+              "RelativeToolTip": "pract10\\Patterns\\RemoveExtraSpacesTransformCreator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T07:34:19.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RemoveExtraSpacesTransform.cs",
+              "DocumentMoniker": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\Patterns\\RemoveExtraSpacesTransform.cs",
+              "RelativeDocumentMoniker": "pract10\\Patterns\\RemoveExtraSpacesTransform.cs",
+              "ToolTip": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\Patterns\\RemoveExtraSpacesTransform.cs",
+              "RelativeToolTip": "pract10\\Patterns\\RemoveExtraSpacesTransform.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T07:34:05.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "pract10\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\MainWindow.xaml",
+              "RelativeToolTip": "pract10\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-23T07:26:15.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UpperCaseTransformCreator.cs",
+              "DocumentMoniker": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\Patterns\\UpperCaseTransformCreator.cs",
+              "RelativeDocumentMoniker": "pract10\\Patterns\\UpperCaseTransformCreator.cs",
+              "ToolTip": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\Patterns\\UpperCaseTransformCreator.cs",
+              "RelativeToolTip": "pract10\\Patterns\\UpperCaseTransformCreator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T07:34:47.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LowerCaseTransformCreator.cs",
+              "DocumentMoniker": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\Patterns\\LowerCaseTransformCreator.cs",
+              "RelativeDocumentMoniker": "pract10\\Patterns\\LowerCaseTransformCreator.cs",
+              "ToolTip": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\Patterns\\LowerCaseTransformCreator.cs",
+              "RelativeToolTip": "pract10\\Patterns\\LowerCaseTransformCreator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T07:34:04.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LowerCaseTransform.cs",
+              "DocumentMoniker": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\Patterns\\LowerCaseTransform.cs",
+              "RelativeDocumentMoniker": "pract10\\Patterns\\LowerCaseTransform.cs",
+              "ToolTip": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\Patterns\\LowerCaseTransform.cs",
+              "RelativeToolTip": "pract10\\Patterns\\LowerCaseTransform.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T07:34:02.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ITextTransform.cs",
+              "DocumentMoniker": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\Patterns\\ITextTransform.cs",
+              "RelativeDocumentMoniker": "pract10\\Patterns\\ITextTransform.cs",
+              "ToolTip": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\Patterns\\ITextTransform.cs",
+              "RelativeToolTip": "pract10\\Patterns\\ITextTransform.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T07:34:00.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\App.xaml",
+              "RelativeDocumentMoniker": "pract10\\App.xaml",
+              "ToolTip": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\App.xaml",
+              "RelativeToolTip": "pract10\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-23T07:33:53.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "pract10\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\AssemblyInfo.cs",
+              "RelativeToolTip": "pract10\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T07:33:38.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "pract10\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\hello\\source\\repos\\pract10\\pract10\\MainWindow.xaml.cs",
+              "RelativeToolTip": "pract10\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAADwv9wAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T07:26:08.528Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
